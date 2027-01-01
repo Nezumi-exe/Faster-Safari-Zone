@@ -40,5 +40,7 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 2. Download the Faster Safari patch for the game you want to play.
 3. [Use this website to apply the patch to a ROM that has Dr. Maple's patch already applied to it.](https://www.marcrobledo.com/RomPatcher.js/)
 
-Apply the patches in this order.
-FireRed/Emerald ROM -> Dr. Maple's Faster FireRed/Emerald patch -> Faster Safari patch
+Apply the patches in this order:
+
+**FireRed/Emerald ROM -> Dr. Maple's Faster FireRed/Emerald patch -> Faster Safari patch
+**
