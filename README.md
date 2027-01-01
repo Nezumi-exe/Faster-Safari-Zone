@@ -42,5 +42,4 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 
 Apply the patches in this order:
 
-**FireRed/Emerald ROM -> Dr. Maple's Faster FireRed/Emerald patch -> Faster Safari patch
-**
+**FireRed/Emerald ROM -> Dr. Maple's Faster FireRed/Emerald patch -> Faster Safari patch**
