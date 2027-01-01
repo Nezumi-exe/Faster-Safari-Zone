@@ -8,11 +8,13 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 
 ### Fishing
 - Faster fishing animation that guarantees an encounter with every cast.
-- Highest level appears first. Will loop back to the highest level after reaching the lowest level. Level resets to the highest after leaving and re-entering Safari Zone.
-
-### Surfing
-- Rotating encounter table and levels.
+- Same encounter table cycling and rotating level changes apply.
 
 ### Rock Smash (Emerald)
 - Breaking rocks guarantees an encounter.
 - Same rotating level changes apply.
+
+## How to install?
+1. Ensure you have already applied Dr. Maple's patch to an existing ROM or it won't work.
+2. Download the patch for the game you want to play.
+3. [url=https://www.marcrobledo.com/RomPatcher.js/]Use this website to apply the patch to a ROM with Dr. Maple's patch already applied to it.[/url]
