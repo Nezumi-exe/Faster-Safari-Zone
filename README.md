@@ -3,7 +3,7 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 
 - Infinite steps in Safari, now for FireRed!
 - Rotating encounter tables. Wild encounters will cycle until exhausting the pool, then they will repeat.
-- Rotating levels. Pokemon will show their highest possible level first, then increment down for each possible level (ex. fishing with a super rod will show a lvl 53 first, then 52, then 51, etc). 
+- Rotating levels. Pokemon will show their highest possible level first, then increment down for each possible level (ex. fishing with a super rod will show a lvl 53 on the first cycle, then 52, then 51, etc). 
 - Safari pokemon no longer flee.
 
 ### Fishing
