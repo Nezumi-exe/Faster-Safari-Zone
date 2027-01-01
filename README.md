@@ -22,6 +22,7 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 | Fleeing Disabled | Safari pokemon no longer have a chance to flee. | FireRed & Emerald
 | Faster Fishing | The casting and reeling animation has been shortened. Each cast guarantees an encounter. | FireRed & Emerald
 | Faster Rock Smashing | Smashing rocks in the Safari Zone guarantees an encounter. Like the grass, fishing, and surfing, the level starts at the highest and goes down 1 level each encounter. | Emerald
+
 <sub>* This is already implemented in Dr. Maple's Faster Emerald patch.</sub>
 
 ## How to install?
