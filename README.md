@@ -8,7 +8,8 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 | Feature | Description | Game |
 |---------|-------------|--------|
 | Infinite Steps | You will no longer be kicked out of the Safari Zone after 600 steps. | FireRed & Emerald* |
-| Rotating Encounters | Shows each encounter in a safari area in a sequence. <img src="safari-preview.gif" width=25%> | FireRed & Emerald |
+| Rotating Encounters | Shows each encounter in a safari area in a sequence. 
+<img src="safari-preview.gif" width=50%> | FireRed & Emerald |
 | Rotating Levels | Levels of Safari pokemon are displayed from highest to lowest. So the lvl 60 surf pivot would start at 60, then 59, then 58 on subsequent encounters. This can be reset by leaving and re-entering the Safari Zone. | FireRed & Emerald |
 | Fleeing Disabled | Safari pokemon no longer have a chance to flee. | FireRed & Emerald
 | Faster Fishing | The casting and reeling animation has been shortened with the dialogue removed. Each cast guarantees an encounter. | FireRed & Emerald
