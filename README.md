@@ -16,6 +16,7 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 
 ## How to install?
 1. Ensure you have already applied Dr. Maple's patch to an existing ROM or it won't work.
+
 [Faster FireRed](https://github.com/DrMaple/Faster-FireRed)
 [Faster Emerald](https://github.com/DrMaple/Faster-Emerald)
 2. Download the Safari Sanity patch for the game you want to play.
