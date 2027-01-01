@@ -5,21 +5,17 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
   <tr>
     <td align="center">
       <img src="images/safari-fishing.gif" width="400"><br>
-      <sub>Fishing Encounters</sub>
     </td>
     <td align="center">
       <img src="images/safari-grass.gif" width="400"><br>
-      <sub>Grass Encounters</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="images/safari-surfing.gif" width="400"><br>
-      <sub>Surfing Encounters</sub>
     </td>
     <td align="center">
       <img src="images/safari-rock-smash.gif" width="400"><br>
-      <sub>Rock Smash Encounters</sub>
     </td>
   </tr>
 </table>
