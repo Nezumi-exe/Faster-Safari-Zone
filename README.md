@@ -2,6 +2,9 @@
 Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go faster. One could argue these make it *too* convenient, but fishing for 8 hours isn't exactly practical.
 
 <img src="images/safari-fishing.gif" width=50%>
+<img src="images/safari-grass.gif" width=50%>
+<img src="images/safari-surfing.gif" width=50%>
+<img src="images/safari-rock-smash.gif" width=50%>
 
 ## What does it change?
 
