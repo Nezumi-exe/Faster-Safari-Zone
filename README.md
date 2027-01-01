@@ -1,7 +1,7 @@
 # Faster-Safari-Zone
 Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go faster. One could argue these make it *too* convenient, but fishing for 8 hours isn't exactly practical.
 
-<img src="RSE_Super_Kaizo_AutoRandomized_[Gameboy_Advance]_--1984.gif" width=50%>
+<img src="RSE_Super_Kaizo_AutoRandomized_[Gameboy_Advance]_--1984.gif">
 
 ## What does it change?
 
