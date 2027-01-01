@@ -17,4 +17,4 @@ Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go fa
 ## How to install?
 1. Ensure you have already applied Dr. Maple's patch to an existing ROM or it won't work.
 2. Download the patch for the game you want to play.
-3. [url=https://www.marcrobledo.com/RomPatcher.js/]Use this website to apply the patch to a ROM with Dr. Maple's patch already applied to it.[/url]
+3. [Use this website to apply the patch to a ROM with Dr. Maple's patch already applied to it.](https://www.marcrobledo.com/RomPatcher.js/)
