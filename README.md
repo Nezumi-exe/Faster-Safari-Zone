@@ -1,6 +1,8 @@
 # Super-Kaizo-Safari-Sanity
 Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go faster. One could argue these make it *too* convenient, but fishing for 8 hours isn't exactly practical.
 
+## Features
+
 | Feature | Description | Game |
 |---------|-------------|--------|
 | Rotating Encounters | Shows each encounter in a safari area in a sequence. | FireRed & Emerald |
