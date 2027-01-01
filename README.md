@@ -1,19 +1,6 @@
 # Super-Kaizo-Safari-Sanity
 Adds some QoL changes to the Safari Zone in FireRed and Emerald to make it go faster. One could argue these make it *too* convenient, but fishing for 8 hours isn't exactly practical.
 
-- Infinite steps in Safari, now for FireRed!
-- Rotating encounter tables. Wild encounters will cycle until exhausting the pool, then they will repeat.
-- Rotating levels. Pokemon will show their highest possible level first, then increment down for each possible level (ex. fishing with a super rod will show a lvl 53 on the first cycle, then 52, then 51, etc). 
-- Safari pokemon no longer flee.
-
-### Fishing
-- Faster fishing animation that guarantees an encounter with every cast.
-- Same encounter table cycling and rotating level changes apply.
-
-### Rock Smash (Emerald)
-- Breaking rocks guarantees an encounter.
-- Same rotating level changes apply.
-
 | Feature | Description | Game |
 |---------|-------------|--------|
 | Rotating Encounters | Shows each encounter in a safari area in a sequence. | FireRed & Emerald |
